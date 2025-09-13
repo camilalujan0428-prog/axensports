@@ -1,0 +1,141 @@
+
+
+/* ===== IMAGEN PRINCIPAL ===== */
+.inicio {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 75vh;
+  overflow: hidden;
+  margin: 30px auto;
+  max-width: 1300px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+.inicio img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(65%) contrast(1.1);
+  border-radius: 20px;
+}
+
+.inicio::after {
+  content: "AXEN SPORTS";
+  position: absolute;
+  font-size: 4rem;
+  font-weight: 900;
+  color: #FFD700;
+  text-shadow: 4px 4px 15px rgba(0,0,0,0.9);
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 6px;
+  animation: fadeIn 2.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(40px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* ===== CONTENEDOR FILTRO + CARRUSEL ===== */
+.productos-section {
+  display: flex;
+  gap: 30px;
+  max-width: 1300px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+/* ===== FILTRO ===== */
+.filtros {
+  flex: 1;
+  max-width: 280px;
+  background: linear-gradient(180deg, #3A0CA3, #4361EE);
+  color: #fff;
+  padding: 25px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  font-family: 'Poppins', sans-serif;
+}
+
+.filtros h3 {
+  text-align: center;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: #FFD700;
+  letter-spacing: 1px;
+}
+
+.filtros label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.filtros select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+  background: #fff;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.filtros select:focus {
+  border: 2px solid #4CC9F0;
+  box-shadow: 0 0 10px rgba(76, 201, 240, 0.5);
+}
+
+.filtros button {
+  width: 100%;
+  padding: 12px;
+  background: #FFD700;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  margin-top: 10px;
+}
+
+.filtros button:hover {
+  background: #F72585;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ===== CARRUSEL ===== */
+.carrusel {
+  flex: 3;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+  padding: 10px;
+}
+
+.carrusel img {
+  width: 200px;
+  height: 250px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  object-fit: cover;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.carrusel img:hover {
+  transform: scale(1.1) rotate(-2deg);  
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+  cursor: pointer;
+}
+

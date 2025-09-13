@@ -1,0 +1,67 @@
+/* Estilo general del body */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Sección de bienvenida */
+.bienvenida {
+    text-align: center;
+    padding: 50px 20px;
+    background: #e6f0ff;
+}
+
+/* Sección del formulario */
+.formulario-section {
+    padding: 40px 20px;
+    background-color: #fff;
+}
+
+.formulario-tienda {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #f1f1f1;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.formulario-tienda h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.formulario-tienda label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.formulario-tienda input,
+.formulario-tienda select,
+.formulario-tienda textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.formulario-tienda input[type="submit"] {
+    background-color: #222;
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.formulario-tienda input[type="submit"]:hover {
+    background-color: #f2b632;
+    color: #000;
+}

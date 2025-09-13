@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXEN SPORTS | Página de inicio</title>
+    <link rel="stylesheet" href="/CSS/contactos.css">
+    <link rel="stylesheet" href="/CSS/menupiedepagina.css">
+    <script src="/JS/inicio.js"></script>
+</head>
+<body>
+    <!-- Menú de navegación principal -->
+    <nav class="menu">
+        <li><a href="/PAGINAS/index.html"     class="btn">Inicio</a></li>
+        <li><a href="/PAGINAS/contactos.html" class="btn">Contactos</a></li>
+        <li><a href="/PAGINAS/acercade.html"  class="btn">Acerca de</a></li>
+        <li><a href="/PAGINAS/productos.html" class="btn">Productos</a></li>
+    </nav>
+
+
+    <!-- Sección de bienvenida -->
+    <section class="bienvenida">
+        <h1>Bienvenida a Axen Sports</h1>
+        <p>Tu tienda de ropa deportiva para mujer, cómoda, moderna y con estilo.</p>
+    </section>
+
+  <section class="formulario-section">
+    <form class="formulario-tienda" action="#" method="post">
+        <h2>¿Quieres conocer nuestro catálogo?</h2>
+        <p>Déjanos tus datos para enviarte la información y asesorarte en tu compra.</p>
+
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telefono">Teléfono / WhatsApp:</label>
+        <input type="tel" id="telefono" name="telefono" required>
+
+        <label for="ciudad">Ciudad:</label>
+        <input type="text" id="ciudad" name="ciudad" required>
+
+        <label for="pais">País:</label>
+        <input type="text" id="pais" name="pais" required>
+
+        <label for="medio">¿Cómo nos encontraste?</label>
+        <select id="medio" name="medio" required>
+            <option value="">Selecciona una opción</option>
+            <option value="instagram">Instagram</option>
+            <option value="facebook">Facebook</option>
+            <option value="google">Google</option>
+            <option value="amigo">Recomendación de un amigo</option>
+            <option value="otro">Otro</option>
+        </select>
+
+        <label for="preferencia">¿Cómo prefieres que te contactemos?</label>
+        <select id="preferencia" name="preferencia" required>
+            <option value="">Selecciona una opción</option>
+            <option value="whatsapp">WhatsApp</option>
+            <option value="correo">Correo electrónico</option>
+            <option value="llamada">Llamada telefónica</option>
+        </select>
+
+        <label for="horario">¿En qué horario podemos contactarte?</label>
+        <input type="text" id="horario" name="horario" placeholder="Ej: de 9am a 12pm">
+
+        <label for="interes">¿Qué tipo de productos te interesan más?</label>
+        <textarea id="interes" name="interes" rows="3" placeholder="Ej: Conjuntos deportivos, leggins, tops, etc."></textarea>
+
+        <label>
+            <input type="checkbox" name="catalogo" required>
+            Deseo recibir el catálogo de productos por WhatsApp o correo.
+        </label>
+
+        <input type="submit" value="Enviar datos">
+    </form>
+</section>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 AXEN SPORTS</p>
+            <p>Contacto: <a href="mailto:info@axensports.com">info@axensports.com</a> | Tel: +57 323 851 23 23</p>
+            <p>Formas de pago: Crédito ADDI - Débito - Efectivo - Transferencias</p>
+            <p>Suscríbete a nuestros planes de clientes VIP</p>
+            <p>Las promociones están sujetas a términos y condiciones</p>
+            <p>Síguenos en 
+                <a href="#">Facebook Axen Sports</a>, 
+                <a href="#">Instagram @axen_sports</a>, 
+                <a href="#">Twitter Axen--Sports</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

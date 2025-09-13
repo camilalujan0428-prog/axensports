@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXEN SPORTS | Página de inicio</title>
+    <link rel="stylesheet" href="/CSS/inicio.css">
+    <link rel="stylesheet" href="/CSS/menupiedepagina.css">
+    <script src="/JS/inicio.js"></script>
+</head>
+<body>
+    <!-- Menú de navegación principal -->
+    <nav class="menu">
+        <li><a href="/PAGINAS/index.html"     class="btn">Inicio</a></li>
+        <li><a href="/PAGINAS/contactos.html" class="btn">Contactos</a></li>
+        <li><a href="/PAGINAS/acercade.html"  class="btn">Acerca de</a></li>
+        <li><a href="/PAGINAS/productos.html" class="btn">Productos</a></li>
+    </nav>
+
+    <!-- Imagen principal destacada -->
+    <section class="inicio">
+        <img src="/NEW COLECCION/conjunto25.jpg" alt="Conjunto deportivo azul y negro" />
+        
+    </section>
+
+<!-- Carrusel con atributos para filtrar -->
+<section class="productos-section">
+
+    
+    <!-- Filtro lateral -->
+    <aside class="filtros">
+        <h3>Filtrar Productos</h3>
+        <form>
+            <label for="categoria">Categoría:</label>
+            <select id="categoria">
+                <option value="">Todos</option>
+                <option value="tops">Tops</option>
+                <option value="leggins">Leggins</option>
+                <option value="conjuntos">Conjuntos</option>
+            </select>
+
+            <label for="color">Color:</label>
+            <select id="color">
+                <option value="">Todos</option>
+                <option value="negro">Negro</option>
+                <option value="azul">Azul</option>
+                <option value="rojo">Rojo</option>
+                <option value="blanco">Blanco</option>
+            </select>
+
+            <label for="talla">Talla:</label>
+            <select id="talla">
+                <option value="">Todas</option>
+                <option value="s">S</option>
+                <option value="m">M</option>
+                <option value="l">L</option>
+                <option value="xl">XL</option>
+            </select>
+
+            <button type="submit">Aplicar Filtros</button>
+        </form>
+    </aside>
+
+    <!-- Carrusel de productos -->
+    <div class="carrusel">
+        <img src="/PRODUCTOS/conjunto10.jpg" data-categoria="conjuntos" data-color="negro" data-talla="m"/>
+        <img src="/PRODUCTOS/conjunto11.jpg" data-categoria="leggins" data-color="azul" data-talla="s"/>
+        <img src="/PRODUCTOS/conjunto12.jpg" data-categoria="tops" data-color="rojo" data-talla="l"/> 
+        <img src="/PRODUCTOS/conjunto13.jpg" data-categoria="conjuntos" data-color="blanco" data-talla="m"/>
+        <img src="/PRODUCTOS/conjunto14.jpg" data-categoria="leggins" data-color="negro" data-talla="xl"/>
+        <img src="/PRODUCTOS/conjunto15.jpg" data-categoria="tops" data-color="azul" data-talla="s"/>
+        <img src="/PRODUCTOS/conjunto16.jpg" data-categoria="conjuntos" data-color="rojo" data-talla="l"/>
+        <img src="/PRODUCTOS/conjunto17.jpg" data-categoria="leggins" data-color="negro" data-talla="m"/>
+    </div>
+</section>
+
+    
+   
+
+    <!-- Pie de página con información y redes -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p><strong>2025 AXEN SPORTS</strong></p>
+            <p>Contacto: <a href="mailto:info@axensports.com">info@axensports.com</a> | Tel: <a href="tel:+573238512323">+57 323 851 23 23</a></p>
+            <p>Formas de pago: Crédito ADDI - Débito - Efectivo - Transferencias</p>
+            <p>Suscríbete: A nuestros planes de clientes VIP</p>
+            <p>Las promociones están sujetas a términos y condiciones</p>
+            <p>Síguenos en 
+                <a href="#" target="_blank">Facebook Axen Sports</a>, 
+                <a href="#" target="_blank">Instagram @axen_sports</a>, 
+                <a href="#" target="_blank">Twitter Axen--Sports</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
